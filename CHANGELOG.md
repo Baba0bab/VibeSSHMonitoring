@@ -4,6 +4,10 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+### Changed
+- SSH.NET updated to 2026.0.1: security hardening (size checks on server messages), better throughput on high-latency connections, and a fix for a race during a key re-exchange started by the server.
+- WebView2 SDK updated to 1.0.4370.26.
+
 ## [1.0.3] - 2026-11-19
 
 Everything since 1.0.2, including the two betas.

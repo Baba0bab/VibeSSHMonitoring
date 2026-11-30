@@ -5,13 +5,13 @@ It includes or depends on the following third-party components, all under licens
 
 | Component | Version | License | Copyright | Source |
 |---|---|---|---|---|
-| SSH.NET | 2026.0.0 | MIT | © Renci 2010-2026 | https://github.com/sshnet/SSH.NET |
+| SSH.NET | 2026.0.1 | MIT | © Renci 2010-2026 | https://github.com/sshnet/SSH.NET |
 | BouncyCastle.Cryptography (SSH.NET dependency) | 2.7.0 | MIT | © The Legion of the Bouncy Castle Inc. 2000-2026 | https://www.bouncycastle.org |
 | Microsoft.Extensions.Logging.Abstractions (SSH.NET dependency) | 8.0.3 | MIT | © Microsoft Corporation | https://github.com/dotnet/runtime |
 | Microsoft.Extensions.DependencyInjection.Abstractions (SSH.NET dependency) | 8.0.2 | MIT | © Microsoft Corporation | https://github.com/dotnet/runtime |
 | Konscious.Security.Cryptography.Argon2 | 1.3.1 | MIT | © 2024 Keef Aragon | https://github.com/kmaragon/Konscious.Security.Cryptography |
 | Konscious.Security.Cryptography.Blake2 (Argon2 dependency) | 1.1.1 | MIT | © 2024 Keef Aragon | https://github.com/kmaragon/Konscious.Security.Cryptography |
-| Microsoft.Web.WebView2 (SDK) | 1.0.4258.31 | BSD-3-Clause | © Microsoft Corporation | https://aka.ms/webview |
+| Microsoft.Web.WebView2 (SDK) | 1.0.4370.26 | BSD-3-Clause | © Microsoft Corporation | https://aka.ms/webview |
 | Velopack (library, installer and updater) | 1.2.161 | MIT | © Velopack Ltd. | https://github.com/velopack/velopack |
 | xterm.js (`@xterm/xterm`) | 6.0.0 | MIT | © 2017-2019 The xterm.js authors, © 2014-2016 SourceLair, © 2012-2013 Christopher Jeffrey | https://github.com/xtermjs/xterm.js |
 | `@xterm/addon-fit` | 0.11.0 | MIT | © The xterm.js authors | https://github.com/xtermjs/xterm.js |

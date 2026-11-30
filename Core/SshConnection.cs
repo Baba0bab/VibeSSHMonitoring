@@ -155,8 +155,7 @@ public static class SshConnector
                     Fingerprint = receivedFingerprint
                 };
             }
-            if (ct.IsCancellationRequested)
-                throw new OperationCanceledException(ct);
+            ct.ThrowIfCancellationRequested();
             // Our own 20 s limit, not a cancellation: otherwise the card would silently keep its old state
             if (ex is OperationCanceledException)
                 throw new SshOperationException(SshErrorKind.Timeout, Loc.T("Ssh.Timeout"), ex);
@@ -474,7 +473,7 @@ public static partial class RemoteExec
         string result = text[..match.Index].TrimStart('\n');
         if (result.EndsWith('\n'))
             result = result[..^1];   // the empty "echo" added before the marker
-        return new CommandResult(int.Parse(match.Groups[1].Value), result);
+        return new CommandResult(int.Parse(match.Groups[1].Value, System.Globalization.CultureInfo.InvariantCulture), result);
     }
 }
 

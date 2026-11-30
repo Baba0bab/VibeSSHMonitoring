@@ -101,7 +101,7 @@ Emplacement des données : `%APPDATA%\VibeSSHMonitoring\config.json` (serveurs, 
 
 ## Compiler depuis les sources
 
-Prérequis : [SDK .NET 10](https://dotnet.microsoft.com/download/dotnet/10.0) et Windows. Visual Studio 2022 (17.14+), Rider ou VS Code sont facultatifs.
+Prérequis : [SDK .NET 10](https://dotnet.microsoft.com/download/dotnet/10.0) et Windows. Visual Studio 2026, Rider ou VS Code sont facultatifs.
 
 ```powershell
 git clone https://github.com/Baba0bab/VibeSSHMonitoring.git
