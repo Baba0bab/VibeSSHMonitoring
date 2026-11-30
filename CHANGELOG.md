@@ -4,9 +4,17 @@ All notable changes to this project are documented here. The format follows [Kee
 
 ## [Unreleased]
 
+## [1.0.4] - 2026-11-30
+
+### Security
+- SSH library (SSH.NET) updated to 2026.0.1: stricter checks on the size of the messages a server sends.
+
 ### Changed
-- SSH.NET updated to 2026.0.1: security hardening (size checks on server messages), better throughput on high-latency connections, and a fix for a race during a key re-exchange started by the server.
-- WebView2 SDK updated to 1.0.4370.26.
+- Faster SSH transfers on high-latency connections.
+- WebView2 SDK (built-in terminal) updated to 1.0.4370.26.
+
+### Fixed
+- A key re-exchange started by the server while a command was being sent could break the SSH connection.
 
 ## [1.0.3] - 2026-11-19
 
@@ -108,7 +116,8 @@ Everything since 1.0.2, including the two betas.
 - Windows installer (per-user, no admin rights, Start menu and desktop shortcuts, clean uninstall) and portable version.
 - Automatic application updates from GitHub Releases (delta downloads, install on exit or on restart, optional pre-releases).
 
-[Unreleased]: https://github.com/Baba0bab/VibeSSHMonitoring/compare/v1.0.3...HEAD
+[Unreleased]: https://github.com/Baba0bab/VibeSSHMonitoring/compare/v1.0.4...HEAD
+[1.0.4]: https://github.com/Baba0bab/VibeSSHMonitoring/compare/v1.0.3...v1.0.4
 [1.0.3]: https://github.com/Baba0bab/VibeSSHMonitoring/compare/v1.0.2...v1.0.3
 [1.0.3-beta.2]: https://github.com/Baba0bab/VibeSSHMonitoring/compare/v1.0.3-beta.1...v1.0.3-beta.2
 [1.0.3-beta.1]: https://github.com/Baba0bab/VibeSSHMonitoring/compare/v1.0.2...v1.0.3-beta.1
